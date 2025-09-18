@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+        
+        <!-- Input Section -->
+        <div class="input-section">
+            <form id="todoForm">
+                <input type="text" id="todoInput" placeholder="Add a todo . . ." required>
+                <input type="date" id="dateInput" placeholder="mm/dd/yyyy" required>
+                <button type="submit" class="add-btn">+</button>
+            </form>
+        </div>
+
+        <!-- Control Section -->
+        <div class="control-section">
+            <div class="filter-dropdown">
+                <button class="filter-btn" id="filterBtn">FILTER</button>
+                <div class="filter-menu" id="filterMenu">
+                    <div class="filter-option" data-filter="all">All Tasks</div>
+                    <div class="filter-option" data-filter="pending">Pending</div>
+                    <div class="filter-option" data-filter="completed">Completed</div>
+                    <div class="filter-option" data-filter="overdue">Overdue</div>
+                </div>
+            </div>
+            <button class="delete-all-btn" id="deleteAllBtn">DELETE ALL</button>
+        </div>
+
+        <!-- Table Section -->
+        <div class="table-section">
+            <div class="table-header">
+                <div class="header-task">TASK</div>
+                <div class="header-date">DUE DATE</div>
+                <div class="header-status">STATUS</div>
+                <div class="header-actions">ACTIONS</div>
+            </div>
+            
+            <div class="table-body" id="tableBody">
+                <div class="no-task">No task found</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
