@@ -58,12 +58,7 @@ class TodoApp {
         // Reset styling
         input.style.borderColor = 'rgba(255, 255, 255, 0.1)';
         
-        if (text.length < 3 && text.length > 0) {
-            input.style.borderColor = '#fc8181';
-            return false;
-        }
-        
-        if (text.length > 100) {
+        if (text.length > 100 || text.length == 0) {
             input.style.borderColor = '#fc8181';
             return false;
         }
